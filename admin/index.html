@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetheris Birthdays | Admin</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            background: radial-gradient(circle at top, #25204b, #090b1c 65%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .panel {
+            width: 100%;
+            max-width: 430px;
+            padding: 38px;
+            border: 1px solid rgba(160, 150, 255, .25);
+            border-radius: 20px;
+            background: rgba(25, 27, 55, .85);
+            box-shadow: 0 0 45px rgba(110, 90, 255, .15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #d8ccff;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #aaa9c9;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            margin: 16px 0 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border-radius: 9px;
+            border: 1px solid #49466f;
+            background: #11142c;
+            color: white;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 14px;
+            border: 0;
+            border-radius: 9px;
+            background: linear-gradient(90deg, #7770e8, #a77be9);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            filter: brightness(1.15);
+        }
+
+        #message {
+            margin-top: 18px;
+            color: #ffb9b9;
+            text-align: center;
+        }
+
+        #dashboard {
+            display: none;
+        }
+
+        #logout {
+            background: #393653;
+        }
+
+        a {
+            display: block;
+            margin-top: 25px;
+            text-align: center;
+            color: #c5baff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="panel">
+        <section id="login">
+            <h1>✧ Aetheris Birthdays</h1>
+            <p class="subtitle">Administration Panel</p>
+
+            <form id="login-form">
+                <label for="email">Email address</label>
+                <input
+                    type="email"
+                    id="email"
+                    required
+                    autocomplete="username"
+                    placeholder="Your email"
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    required
+                    autocomplete="current-password"
+                    placeholder="Your password"
+                >
+
+                <button type="submit">Sign In</button>
+            </form>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section id="dashboard">
+            <h1>✧ Welcome, Admin</h1>
+            <p class="subtitle">Aetheris Birthdays Dashboard</p>
+
+            <p>You are connected to the administration panel.</p>
+
+            <button id="logout">Sign Out</button>
+        </section>
+
+        <a href="../index.html">← Back to Aetheris Studios</a>
+    </main>
+
+    <script src="../js/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>
