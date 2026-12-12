@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: radial-gradient(circle at top, #25204b, #090b1c 65%);
+    background-attachment: fixed;
+    padding: 30px 20px;
+}
+
+.page {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ===== En-tête ===== */
+
+.hero {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    margin: 0 0 10px;
+    font-size: 2.2rem;
+    color: #d8ccff;
+    text-shadow: 0 0 25px rgba(167, 123, 233, .45);
+}
+
+.tagline {
+    margin: 0;
+    color: #aaa9c9;
+}
+
+.status {
+    text-align: center;
+    color: #aaa9c9;
+    margin: 20px 0;
+}
+
+.status.error {
+    color: #ffb9b9;
+}
+
+/* ===== Cartes ===== */
+
+.card {
+    margin-bottom: 24px;
+    padding: 24px;
+    border: 1px solid rgba(160, 150, 255, .25);
+    border-radius: 18px;
+    background: rgba(25, 27, 55, .85);
+    box-shadow: 0 0 40px rgba(110, 90, 255, .12);
+}
+
+.card h2 {
+    margin: 0 0 16px;
+    font-size: 1.2rem;
+    color: #d8ccff;
+}
+
+.today {
+    border-color: rgba(232, 201, 106, .6);
+    box-shadow: 0 0 40px rgba(232, 201, 106, .18);
+}
+
+.today h2 {
+    color: #e8c96a;
+}
+
+/* ===== Listes ===== */
+
+.list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(160, 150, 255, .15);
+}
+
+.list li:last-child {
+    border-bottom: 0;
+}
+
+.item-name {
+    font-weight: bold;
+}
+
+.item-date {
+    margin-top: 4px;
+    font-size: .9rem;
+    color: #aaa9c9;
+}
+
+.soon {
+    color: #e8c96a;
+    font-size: .9rem;
+    white-space: nowrap;
+}
+
+.empty {
+    color: #aaa9c9;
+}
+
+/* ===== Mois ===== */
+
+.section-title {
+    margin: 36px 0 16px;
+    text-align: center;
+    color: #d8ccff;
+}
+
+.months {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.month-card {
+    padding: 20px;
+    border: 1px solid rgba(160, 150, 255, .2);
+    border-radius: 16px;
+    background: rgba(17, 20, 44, .7);
+}
+
+.month-card h3 {
+    margin: 0 0 12px;
+    color: #a77be9;
+    font-size: 1.05rem;
+}
+
+.month-card.current {
+    border-color: rgba(232, 201, 106, .55);
+}
+
+.month-card.current h3 {
+    color: #e8c96a;
+}
+
+/* ===== Lien de retour ===== */
+
+.back {
+    display: block;
+    margin-top: 35px;
+    text-align: center;
+    color: #c5baff;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
