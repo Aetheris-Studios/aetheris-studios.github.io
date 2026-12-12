@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetheris Birthdays</title>
+    <link rel="stylesheet" href="css/birthdays.css">
+</head>
+<body>
+
+    <main class="page">
+        <header class="hero">
+            <h1>✧ Aetheris Birthdays</h1>
+            <p class="tagline">Celebrating the members of Aetheris Studios</p>
+        </header>
+
+        <p id="status" class="status" role="status">Loading birthdays...</p>
+
+        <section id="today-section" class="card today" hidden>
+            <h2>🎂 Today’s birthdays</h2>
+            <ul id="today-list" class="list"></ul>
+        </section>
+
+        <section id="upcoming-section" class="card" hidden>
+            <h2>Upcoming birthdays</h2>
+            <ul id="upcoming-list" class="list"></ul>
+        </section>
+
+        <section id="months-section" hidden>
+            <h2 class="section-title">All birthdays by month</h2>
+            <div id="months" class="months"></div>
+        </section>
+
+        <a class="back" href="./">← Back to Aetheris Studios</a>
+    </main>
+
+    <script src="js/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/birthdays.js"></script>
+
+</body>
+</html>
