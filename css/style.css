@@ -1480,3 +1480,36 @@ footer {
         transform: scale(0.7);
     }
 }
+
+/* =========================================================
+   PROJECTS - VERTICAL SCROLL LIST
+========================================================= */
+
+.projects-grid {
+    max-height: 520px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* Laisse la place à l'effet de survol des cartes */
+    padding: 12px;
+    margin: -12px;
+
+    scrollbar-width: thin;
+    scrollbar-color:
+            rgba(86, 168, 255, 0.5)
+            transparent;
+}
+
+/* Sur téléphone et petite tablette : la page défile normalement */
+@media (max-width: 900px) {
+
+    .projects-grid {
+        max-height: none;
+
+        overflow: visible;
+
+        padding: 0;
+        margin: 0;
+    }
+}
